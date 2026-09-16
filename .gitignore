@@ -229,3 +229,8 @@ __marimo__/
 
 # macOS Finder
 .DS_Store
+
+# Passive export, deliberately untracked. Issues live in the local Dolt DB and sync
+# via refs/dolt/data on the same GitHub remote, so this file carries no data git does
+# not already move. `export.auto` stays on: it is still written fresh for local viewers.
+.beads/issues.jsonl
